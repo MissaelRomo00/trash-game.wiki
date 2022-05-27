@@ -4,10 +4,10 @@ Lista de objetos y sus categorías:
 
 
 Orgánica:                 
--Manzana  
+-Manzana
 -Cascara de plátano
--Flores      
--Cascara de huevo  
+-Flores
+-Cascara de huevo
 -Hojas de árbol
 
 Inorgánica:               
