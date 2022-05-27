@@ -19,7 +19,7 @@ Inorgánica:
 
 Reciclado:
 -Botella de vidrio
--Lata de aluminio            
+-Lata de aluminio       
 -Botella de plástico
 -Caja de cartón
 -Tabla de madera           
