@@ -1,6 +1,8 @@
 Welcome to the trash-game wiki!
 
 Lista de objetos y sus categorías:
+
+
 Orgánica:                 
 -Manzana  
 -Cascara de plátano
